@@ -18,4 +18,4 @@ Este script se ejecuta con privilegios de administrador en el equipo para habili
 También puedes ejecutar el script directamente desde PowerShell como administrador con el siguiente comando:
 
 ```powershell
-irm "[https://raw.githubusercontent.com/er1xkkk/ActivatedServices/refs/heads/main/script.ps1](https://raw.githubusercontent.com/er1xkkk/ActivatedServices/refs/heads/main/script.ps1)" | iex
+irm "https://raw.githubusercontent.com/er1xkkk/ActivatedServices/main/script.ps1" | iex
